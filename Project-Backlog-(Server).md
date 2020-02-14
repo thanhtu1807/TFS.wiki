@@ -3,7 +3,7 @@
 ## Users ##
 ID | As a/an | I want to... | so that... | Sprint | Priority | Status | Ticket ID
 ---|---------|--------------|------------|-------|----------|--------|----------
-1|User|Set up environment|I can start my application|...|Major|In-Progress|[#1]
+1|User|Set up environment|I can start my application|...|Major|In-Progress|[#1](../../issues/1)
 2|User|[Create new users for new members](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/USERS/CRUD%20users)|they can start using the system|...|Major|In-Progress|#3
 3|User|[View users in the system as list/detail](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/USERS/CRUD%20users)|I can manage users in the system|...|Major|In-Progress|#3
 4|User|[Edit users in the system](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/USERS/CRUD%20users)|I can update user information|...|Major|In-Progress|#3
