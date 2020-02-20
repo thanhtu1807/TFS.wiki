@@ -8,8 +8,8 @@ ID | As a/an | I want to... | so that... | Sprint | Priority | Status | Ticket I
 3|User|[View users in the system as list/detail](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/USERS/CRUD%20users)|I can manage users in the system|...|Major|In-Progress|[#3](../issues/3)
 4|User|[Edit users in the system](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/USERS/CRUD%20users)|I can update user information|...|Major|In-Progress|[#3](../issues/3)
 5|User|[Delete users in the system](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/USERS/CRUD%20users)|I can remove users from the system|...|Major|In-Progress|[#3](../issues/3)
-6|User|[Login to the system](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/USERS/Login-Logout)|I can start my work|...|Major|In-Progress|#5
-7|User|[Logout of the system](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/USERS/Login-Logout)|I can finish my work|...|Major|In-Progress|#5
+6|User|[Login to the system](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/USERS/Login-Logout)|I can start my work|...|Major|In-Progress|[#4](../issues/4)
+7|User|[Logout of the system](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/USERS/Login-Logout)|I can finish my work|...|Major|In-Progress|[#4](../issues/4)
 
 ## Topic ##
 ID | As a/an | I want to... | so that... | Sprint | Priority | Status | Ticket ID
