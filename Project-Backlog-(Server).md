@@ -4,10 +4,10 @@
 ID | As a/an | I want to... | so that... | Sprint | Priority | Status | Ticket ID
 ---|---------|--------------|------------|-------|----------|--------|----------
 1|User|Set up environment|I can start my application|...|Major|In-Progress|[#1](../issues/1)
-2|User|[Create new users for new members](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/USERS/CRUD%20users)|they can start using the system|...|Major|In-Progress|#3
-3|User|[View users in the system as list/detail](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/USERS/CRUD%20users)|I can manage users in the system|...|Major|In-Progress|#3
-4|User|[Edit users in the system](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/USERS/CRUD%20users)|I can update user information|...|Major|In-Progress|#3
-5|User|[Delete users in the system](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/USERS/CRUD%20users)|I can remove users from the system|...|Major|In-Progress|#3
+2|User|[Create new users for new members](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/USERS/CRUD%20users)|they can start using the system|...|Major|In-Progress|[#3](../issues/3)
+3|User|[View users in the system as list/detail](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/USERS/CRUD%20users)|I can manage users in the system|...|Major|In-Progress|[#3](../issues/3)
+4|User|[Edit users in the system](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/USERS/CRUD%20users)|I can update user information|...|Major|In-Progress|[#3](../issues/3)
+5|User|[Delete users in the system](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/USERS/CRUD%20users)|I can remove users from the system|...|Major|In-Progress|[#3](../issues/3)
 6|User|[Login to the system](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/USERS/Login-Logout)|I can start my work|...|Major|In-Progress|#5
 7|User|[Logout of the system](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/USERS/Login-Logout)|I can finish my work|...|Major|In-Progress|#5
 
@@ -22,18 +22,18 @@ ID | As a/an | I want to... | so that... | Sprint | Priority | Status | Ticket I
 ## Groups ##
 ID | As a/an | I want to... | so that... | Sprint | Priority | Status | Ticket ID
 ---|---------|--------------|------------|-------|----------|--------|----------
-1|User|[Create new group](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/GROUPS/CRUD%20groups)|I can ...|...|Major|In-Progress|#6
-2|User|[View group in the system](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/GROUPS/CRUD%20groups)|I can ...|...|Major|In-Progress|#6
-3|User|[Edit group in the system](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/GROUPS/CRUD%20groups)|I can ...|...|Major|In-Progress|#6
-4|User|[Delete group in the system](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/GROUPS/CRUD%20groups)|I can ...|...|Major|In-Progress|#6
+1|User|[Create new group](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/GROUPS/CRUD%20groups)|I can ...|...|Major|In-Progress|[#3](../issues/3)
+2|User|[View group in the system](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/GROUPS/CRUD%20groups)|I can ...|...|Major|In-Progress|[#3](../issues/3)
+3|User|[Edit group in the system](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/GROUPS/CRUD%20groups)|I can ...|...|Major|In-Progress|[#3](../issues/3)
+4|User|[Delete group in the system](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/GROUPS/CRUD%20groups)|I can ...|...|Major|In-Progress|[#3](../issues/3)
 
 ## Roles ##
 ID | As a/an | I want to... | so that... | Sprint | Priority | Status | Ticket ID
 ---|---------|--------------|------------|-------|----------|--------|----------
-1|User|[Create new roles](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/ROLES/CRUD%20roles)|I can ...|...|Major|In-Progress|#4
-2|User|[View roles in the system](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/ROLES/CRUD%20roles)|I can ...|...|Major|In-Progress|#4
-3|User|[Edit roles in the system](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/ROLES/CRUD%20roles)|I can ...|...|Major|In-Progress|#4
-4|User|[Delete roles in the system](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/ROLES/CRUD%20roles)|I can ...|...|Major|In-Progress|#4
+1|User|[Create new roles](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/ROLES/CRUD%20roles)|I can ...|...|Major|In-Progress|[#3](../issues/3)
+2|User|[View roles in the system](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/ROLES/CRUD%20roles)|I can ...|...|Major|In-Progress|[#3](../issues/3)
+3|User|[Edit roles in the system](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/ROLES/CRUD%20roles)|I can ...|...|Major|In-Progress|[#3](../issues/3)
+4|User|[Delete roles in the system](https://bitbucket.org/tmafeebacksystem/tmafeedbacksystem/wiki/%5BSERVER%5D/ROLES/CRUD%20roles)|I can ...|...|Major|In-Progress|[#3](../issues/3)
 
 ## Functions ##
 ID | As a/an | I want to... | so that... | Sprint | Priority | Status | Ticket ID
